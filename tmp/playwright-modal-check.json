@@ -1,0 +1,33 @@
+{
+  "clicked": "media-button",
+  "buttonCount": 239,
+  "hasOverlay": true,
+  "hasContent": true,
+  "overlay": {
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "2000"
+  },
+  "content": {
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "1",
+    "width": "672px",
+    "height": "445.188px",
+    "transform": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)"
+  },
+  "rect": {
+    "x": 397,
+    "y": 6516.28125,
+    "width": 672,
+    "height": 445.1875
+  },
+  "bodyOverflowX": "hidden",
+  "bodyOverflowY": "hidden",
+  "bodyInlineOverflow": "hidden",
+  "h1": "كنوز مصر",
+  "h2": "المصادر"
+}

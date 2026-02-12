@@ -1,0 +1,20 @@
+{
+  "clicked": "media-button",
+  "hasOverlay": true,
+  "hasContent": true,
+  "overlayRect": {
+    "x": 0,
+    "y": 0,
+    "width": 1466,
+    "height": 768
+  },
+  "rect": {
+    "x": 397,
+    "y": 163,
+    "width": 672,
+    "height": 442
+  },
+  "scrollY": 0,
+  "viewportH": 768,
+  "bodyInlineOverflow": "hidden"
+}
